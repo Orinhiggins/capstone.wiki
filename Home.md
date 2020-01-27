@@ -1,9 +1,9 @@
-#Schedule
+# Schedule
 
 
  Due Date  |   What is due? 
 -------|-------
- 1/27  |  Project Description (Rough Draft)
+## 1/27  |  Project Description (Rough Draft)
  2/1      |  Project Description  
  2/9      |   Project Elicitations 
  2/9      |   Updated Project Description
