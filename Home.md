@@ -1,7 +1,6 @@
-# Capstone Project
-## Occupied Conference Room Reporter
+ Capstone Project
+Occupied Conference Room Reporter
 
-# Schedule 
 
 [ ] ## Due Date  |  -  What is due?
 ## **  1/27  |   - Project Description (Rough Draft)**
