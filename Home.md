@@ -1,2 +1,2 @@
 # Capstone Project
-## Occupied Room Finder
+## Occupied Conference Room Reporter
