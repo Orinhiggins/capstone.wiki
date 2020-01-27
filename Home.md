@@ -1,10 +1,10 @@
-* - [ ] **1/27**  **Project Description (Rough Draft)**
-- [ ] 2/1      Project Description 
-- [ ] 2/9       Project Elicitations
-- [ ] 2/9        Updated Project Description
-- [ ] 2/16    Functional Requirements
-- [ ] 2/16    Project Timeline
-- [ ] 2/18      Progress Report Presentation I
+1. - [ ] **1/27**  **Project Description (Rough Draft)**
+2. - [ ] 2/1      Project Description 
+3. - [ ] 2/9       Project Elicitations
+4. - [ ] 2/9        Updated Project Description
+5. - [ ] 2/16    Functional Requirements
+6. - [ ] 2/16    Project Timeline
+7. - [ ] 2/18      Progress Report Presentation I
 - [ ] 2/20   Progress Report Presentation II
 - [ ] 2/29     Systems Architecture Report
 - [ ] 2/29     Software Design Report 
