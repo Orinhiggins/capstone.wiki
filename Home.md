@@ -20,3 +20,9 @@
 ### 4/13     - Technical Report 
 ### 4/14     - Final Software Group Project 
 ### 4/14     - User Guide
+### 4/15     - Project Evaluations (Lab Mandatory)
+### 4/16     - 'Dry-Run' Project final Presentations
+### 4/21     - 'Dry-Run' Project final Presentations
+### 4/22.    - Group Presentations (Attendance is Mandatory)
+### 4/23.      PPT Slides (between 15 and 20) of the project
+### 4/28.      Demo Software Project
