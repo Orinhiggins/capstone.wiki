@@ -1,10 +1,9 @@
 # Capstone Project
 ## Occupied Conference Room Reporter
 
-
 # Schedule 
 ##  Due Date:  What is due?
-### 2/1      - Project Description 
+# 2/1        - Project Description 
 ### 2/9      - Project Elicitations
 ### 2/9      - Updated Project Description
 ### 2/16     - Functional Requirements 
