@@ -1,4 +1,4 @@
-Orin  - Hardware and data mock up + performance reqs + interfaces
+- [ ]Orin  - Hardware and data mock up + performance reqs + interfaces
 John  - Physical env + users
 Radu  - Security + reliability
 Rabah - Functionality + maintainability
